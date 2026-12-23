@@ -16,7 +16,7 @@ Je conçois des applications web, des outils métier et des produits construits 
 <a href="https://www.trinitystudio.fr"><img src="assets/trinitystudio.png" alt="Trinity Studio"></a>
 <h3>Trinity Studio</h3>
 <p>Outils métier sur mesure pour PME et ETI : CRM, intranets, portails B2B.</p>
-<p><a href="https://www.trinitystudio.fr">Site</a> · <a href="https://github.com/BaptisteLam/trinitystudio">Code</a></p>
+<p><a href="https://www.trinitystudio.fr">Site</a></p>
 </td>
 </tr>
 <tr>
