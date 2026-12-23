@@ -29,7 +29,7 @@ I build web apps, business tools and AI-powered products.
 <td width="50%" valign="top">
 <a href="https://nexus-three-blond.vercel.app"><img src="assets/nexus-crm.png" alt="Nexus CRM"></a>
 <h3>Nexus CRM</h3>
-<p>A CRM you build by talking to AI.</p>
+<p>A CRM that builds itself from a description of your business (prototype).</p>
 <p><a href="https://nexus-three-blond.vercel.app">Live site</a> · <a href="https://github.com/BaptisteLam/nexus-ai-crm">Code</a></p>
 </td>
 </tr>
@@ -43,7 +43,7 @@ I build web apps, business tools and AI-powered products.
 <td width="50%" valign="top">
 <a href="https://nexus-desktop.netlify.app"><img src="assets/nexus-desktop.png" alt="Nexus Desktop"></a>
 <h3>Nexus Desktop</h3>
-<p>Desktop automation in natural language.</p>
+<p>Desktop automation in natural language (prototype).</p>
 <p><a href="https://nexus-desktop.netlify.app">Live site</a> · <a href="https://github.com/BaptisteLam/nexus-desktop-automation">Code</a></p>
 </td>
 </tr>
