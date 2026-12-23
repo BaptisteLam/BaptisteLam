@@ -44,7 +44,7 @@ Je conçois des applications web, des outils métier et des produits construits 
 <a href="https://chinese-business-club.pages.dev"><img src="assets/chinese-business-club.png" alt="Chinese Business Club"></a>
 <h3>Chinese Business Club</h3>
 <p>Site vitrine pour un club d'affaires parisien.</p>
-<p><a href="https://chinese-business-club.pages.dev">Site</a> · <a href="https://github.com/BaptisteLam/chinese-business-club-website">Code</a></p>
+<p><a href="https://chinese-business-club.pages.dev">Site</a></p>
 </td>
 </tr>
 <tr>
