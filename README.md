@@ -1,4 +1,4 @@
-# Baptiste Lamidey
+# Baptiste 
 
 Je conçois des applications web, des outils métier et des produits construits autour de l'IA.
 
