@@ -7,7 +7,7 @@ I build web apps, business tools and AI-powered products.
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://catchpen.baptiste-trinitystudio.workers.dev"><img src="assets/catchpen.png" alt="Catchpen: crash tests for AI agents" width="100%"></a>
+<a href="https://catchpen.baptiste-trinitystudio.workers.dev"><img src="assets/catchpen.jpg" alt="Catchpen: crash tests for AI agents" width="100%"></a>
 <h3>Catchpen</h3>
 <p>Crash tests for AI agents. It breaks the services your agent depends on, then shows if it paid, refunded or ordered twice. Any model, MCP, HTTP or command line.</p>
 <p><a href="https://catchpen.baptiste-trinitystudio.workers.dev">Live site</a> · <a href="https://catchpen.baptiste-trinitystudio.workers.dev/docs">Docs</a></p>
